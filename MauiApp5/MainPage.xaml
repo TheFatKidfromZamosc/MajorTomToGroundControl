@@ -1,0 +1,121 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp5.MainPage">
+
+    <ScrollView BackgroundColor="Cornsilk">
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label x:Name="Block"
+                   MinimumWidthRequest="300"
+                   HeightRequest="100"
+                  HorizontalOptions="FillAndExpand"
+                   BackgroundColor="AntiqueWhite"
+                   />
+          
+            <Label
+                Text="Dobierz kolor suwakami i zapisz przyciskiem"
+                HorizontalOptions="Start"/>
+
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label
+                    Margin="20"
+                    Text="R"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    WidthRequest="30"/>
+                <Slider VerticalOptions="Center"
+                        Margin="20"
+                        Minimum="0"
+                        Maximum="255"
+                        Value="255"
+                        ValueChanged="OnSliderValueChangedR"
+                        x:Name="RedSlider"
+                          WidthRequest="600"
+                       HorizontalOptions="CenterAndExpand"
+                        
+                        />
+                <Label
+              x:Name="R"
+                    Margin="20"
+                  Text="255"
+                  HorizontalOptions="Center"
+              VerticalOptions="Center"
+                  WidthRequest="30" 
+    />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label
+                    Margin="20"
+                    Text="G"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    WidthRequest="30"/>
+                <Slider VerticalOptions="Center"
+                        Margin="20"
+                        Minimum="0"
+                        Maximum="255"
+                        Value="255"
+                        ValueChanged="OnSliderValueChangedG"
+                        x:Name="GreenSlider"
+                          WidthRequest="600"
+                        />
+                <Label
+                   Margin="20"
+                    x:Name="G"
+                    Text="255"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    WidthRequest="30" 
+                    />
+            </HorizontalStackLayout>    
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Label
+                    Text="B"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    WidthRequest="30"
+                    Margin="20"
+                    />
+                <Slider VerticalOptions="Center"
+                        Minimum="0"
+                        Maximum="255"
+                        Value="255"
+                        ValueChanged="OnSliderValueChangedB"
+                        x:Name="BlueSlider"
+                        WidthRequest="600"
+                        Margin="20"
+                        />
+                <Label
+                   Margin="20"
+                    x:Name="B"
+                    Text="255"
+                    HorizontalOptions="Center"
+                    VerticalOptions="Center"
+                    WidthRequest="30"/>
+            </HorizontalStackLayout>
+            <Button
+                x:Name="Zapisz"
+                Text="Pobierz" 
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Center"
+                WidthRequest="200"
+                 BackgroundColor="Peru"
+                 TextColor="Black"
+               />
+            <Label
+                Padding="20"
+                x:Name="Hex"
+                BackgroundColor="White"
+                Text="255, 255, 255"
+                WidthRequest="200"
+                HorizontalOptions="Center"
+                FontSize="18"
+                />
+        </VerticalStackLayout>
+        
+    </ScrollView>
+
+</ContentPage>
